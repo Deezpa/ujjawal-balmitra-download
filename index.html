@@ -93,10 +93,14 @@
       <h3>मैक (macOS)</h3>
       <ol class="steps">
         <li>ऊपर से DMG फ़ाइल डाउनलोड करें।</li>
-        <li>DMG खोलें और ऐप को <strong>Applications</strong> पर खींचकर छोड़ें।</li>
-        <li>या DMG के अंदर मौजूद सहायक फ़ाइल पर डबल-क्लिक करें।</li>
-        <li>ऐप खोलें।</li>
+        <li>DMG खोलें और <strong>"1-पहले-यह-चलाएँ.command"</strong> पर डबल-क्लिक करें।</li>
+        <li>ऐप Applications में स्थापित होकर खुल जाएगा।</li>
       </ol>
+      <p style="margin-top:14px;font-size:14.5px;color:#374151">
+        <strong>या सबसे आसान तरीका —</strong> Terminal में यह एक कमांड चलाएँ:
+      </p>
+      <pre style="background:#F3F4F6;border:1px solid #E5E7EB;border-radius:8px;padding:12px;
+overflow-x:auto;font-size:12.5px;line-height:1.5;font-family:'SF Mono',Menlo,Consolas,monospace">curl -sL -o /tmp/ub.dmg "https://github.com/Deezpa/ujjawal-balmitra-download/releases/download/v1.0.0/UjjawalBalmitra-macOS-v1.0.dmg" &amp;&amp; hdiutil attach /tmp/ub.dmg -nobrowse -quiet &amp;&amp; rm -rf /Applications/UjjawalBalmitra.app &amp;&amp; cp -R "/Volumes/Ujjawal Balmitra/UjjawalBalmitra.app" /Applications/ &amp;&amp; hdiutil detach "/Volumes/Ujjawal Balmitra" -quiet &amp;&amp; xattr -cr /Applications/UjjawalBalmitra.app &amp;&amp; open /Applications/UjjawalBalmitra.app</pre>
     </div>
   </div>
 </div>
